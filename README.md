@@ -47,3 +47,7 @@ Book Project의 안드로이드 동영상 플레이어 **플레이**에 들어 �
 - FFmpeg 소스는 [Releases](../../releases)의 `ffmpeg-src.tar.gz`, JNI 래퍼는 [`jni/`](jni), 빌드 스크립트는 [`tools/build-ffmpeg.sh`](tools/build-ffmpeg.sh)에 있습니다.
 - 바꾼 FFmpeg로 다시 빌드해 APK의 `libffmpegJNI.so`를 바꿔 넣을 수 있습니다(바꾼 APK는 다시 서명해야 함).
 - Dolby·DTS 형식의 특허 사용 허락은 위 소프트웨어 라이선스와 별개입니다.
+
+## Privacy policy / 개인정보처리방침
+
+https://bundelldebug.github.io/play-ffmpeg-source/privacy.html
